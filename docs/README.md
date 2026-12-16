@@ -93,6 +93,25 @@ acompanham o pacote em lib/.
 | EXCECOES_CONHECIDAS.csv | divergências documentadas em relação às cadeiras esperadas |
 | reconstruir_banco.zip | scripts, bibliotecas de verificação e tabelas de referência que reconstroem o banco a partir dos dados brutos |
 
+## Pacote em R
+
+O pacote `bocel`, disponível no CRAN, carrega as tabelas do depósito em R, já com
+o tipo de cada coluna definido pelo livro de códigos.
+
+```r
+install.packages("bocel")
+library(bocel)
+bocel_tabelas()
+ocupacoes <- bocel_ler("ocupacoes")
+```
+
+O argumento `versao` fixa a versão do banco, e o objeto `dicionario` descreve as
+variáveis. O código do pacote está em https://github.com/igornovaeslins/bocel-r,
+sob licença MIT.
+
+> Lins, Igor Novaes. (2026). bocel: Access the Brazilian Elective Office Occupancy
+> Database (BOCEL) [Pacote R]. CRAN. https://doi.org/10.32614/CRAN.package.bocel
+
 ## Como citar
 
 > Lins, Igor Novaes. (2026). Banco de Ocupação de Cargos Eletivos no Brasil / Brazilian
